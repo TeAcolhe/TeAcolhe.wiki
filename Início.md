@@ -2,7 +2,7 @@
 
 ## Introdução
 
-A Plataforma **TeAcolhe** é uma solução inovadora e que nasce da necessidade de oferecer apoio, informação e acolhimento a pessoas que enfrentam desafios de saúde mental. Comprometida em ser um guia confiável, a plataforma concentra-se em:
+**A Plataforma TeAcolhe** é uma solução inovadora e que nasce da necessidade de oferecer apoio, informação e acolhimento a pessoas que enfrentam desafios de saúde mental. Comprometida em ser um guia confiável, a plataforma concentra-se em:
 
 A Plataforma TeAcolhe nasce da necessidade de oferecer apoio, informação e acolhimento a pessoas que enfrentam desafios de saúde mental. Comprometida em ser um guia confiável, a plataforma concentra-se em:
 
