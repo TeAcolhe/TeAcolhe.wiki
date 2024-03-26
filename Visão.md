@@ -2,7 +2,7 @@
 
 **Descrição do problema:**
 
-|**O problema** | Nos diversos desafios na missão de oferecer apoio e informações para saúde mental. |
+|**O problema** | Diversos desafios na missão de oferecer apoio e informações para saúde mental. |
 | :- | :- |
 |**Afeta**| Pessoas com transtornos mentais, seus amigos e familiares, profissionais da saúde mental e toda comunidade em geral. |
 |**Cujo impacto é**| Ampliação do apoio e informações para saúde mental, melhoria na qualidade de vida das pessoas, fortalecimento da rede de apoio e a promoção da saúde mental na comunidade|
