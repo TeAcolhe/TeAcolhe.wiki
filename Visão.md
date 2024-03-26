@@ -1,4 +1,4 @@
-**Descrição do problema:**
+** 1. Descrição do problema:**
 
 |**Motivo** | Descrição |
 | :- | :- |
@@ -6,4 +6,12 @@
 |**Afeta**| Pessoas com transtornos mentais, seus amigos e familiares, profissionais da saúde mental e toda comunidade em geral. |
 |**Cujo impacto é**| Ampliação do apoio e informações para saúde mental, melhoria na qualidade de vida das pessoas, fortalecimento da rede de apoio e a promoção da saúde mental na comunidade|
 |**Um boa solução seria**| Criar uma aplicação que seja um oásis de apoio, informação e acolhimento para quem enfrenta os desafios da saúde mental. Mais do que um guia confiável, ela é um farol que ilumina o caminho para o bem-estar mental.|
+
+## 2. Descrição das partes interessadas
+
+| Nome          | Descrição                                                                                                                                                                                                   | Responsabilidade                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           |
+| ------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Administrador | Usuários responsáveis pela gestão e manutenção da plataforma, incluindo a verificação de conteúdo publicado, monitoramento de atividades e solução de problemas técnicos                                    | - Gerenciar a estrutura do sistema <br>- Gerenciar a veracidade das informações <br>- Gerenciar o suporte técnico                                                                                                                                                                                                                                                                                                                         |
+| Profissionais de saúde | - | - |
+| Visitante     |- | -                                                                                                                                                                                                                                                                                                                                                                                                                                 |
 
