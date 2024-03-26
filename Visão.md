@@ -1,5 +1,3 @@
-## Bem-vindo ao TeAcolhe wiki!
-
 **Descrição do problema:**
 
 |**O problema** | Diversos desafios na missão de oferecer apoio e informações para saúde mental. |
